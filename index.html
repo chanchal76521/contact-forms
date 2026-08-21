@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow - Todo App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <p class="welcome">Stay organized ✨</p>
+                <h1>My Tasks</h1>
+            </div>
+
+            <div class="date" id="currentDate"></div>
+        </header>
+
+
+        <!-- Progress -->
+        <section class="progress-card">
+
+            <div class="progress-info">
+                <div>
+                    <span>Today's Progress</span>
+                    <strong id="progressText">0%</strong>
+                </div>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+        </section>
+
+
+        <!-- Add Task -->
+        <section class="add-task">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What needs to be done?"
+                autocomplete="off"
+            >
+
+            <button id="addBtn">
+                + Add Task
+            </button>
+
+        </section>
+
+
+        <!-- Search -->
+        <div class="search-box">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search tasks..."
+            >
+
+        </div>
+
+
+        <!-- Filters -->
+        <div class="filters">
+
+            <button class="filter active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter" data-filter="completed">
+                Completed
+            </button>
+
+        </div>
+
+
+        <!-- Task List -->
+        <section id="taskList" class="task-list">
+        </section>
+
+
+        <!-- Empty State -->
+        <div id="emptyState" class="empty-state">
+
+            <div class="empty-icon">📝</div>
+
+            <h2>No tasks found</h2>
+
+            <p>
+                Add a task and start getting things done.
+            </p>
+
+        </div>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            <span>
+                <strong id="taskCount">0</strong> tasks remaining
+            </span>
+
+            <button id="clearCompleted">
+                Clear completed
+            </button>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
